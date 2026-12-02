@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Little Steps is a cheerful to-do app to help you organise your day, one task at a time.">
+    <title>Little Steps | Your Daily To-Do List</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="topbar">
+            <a href="#" class="logo">little steps<span>♡</span></a>
+            <p class="topbar-note">A little progress every day.</p>
+        </header>
+
+        <main>
+            <section class="welcome-section">
+                <div>
+                    <p class="eyebrow">YOUR LITTLE PRODUCTIVITY CORNER</p>
+                    <h1>Make today <em>count.</em></h1>
+                    <p class="welcome-text">
+                        One task at a time. One little step at a time.
+                    </p>
+                </div>
+                <div class="welcome-decoration">✿</div>
+            </section>
+
+            <section class="progress-card">
+                <div class="progress-top">
+                    <div>
+                        <p class="eyebrow">YOUR DAILY PROGRESS</p>
+                        <h2>Look how far you've come!</h2>
+                    </div>
+                    <div class="progress-emoji">🌷</div>
+                </div>
+
+                <div class="progress-stats">
+                    <span id="progress-count">0 of 0 tasks completed</span>
+                    <strong id="progress-percent">0%</strong>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </section>
+
+            <section class="task-entry-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">A FRESH START</p>
+                        <h2>Add a little task</h2>
+                    </div>
+                    <span class="heading-flower">✿</span>
+                </div>
+
+                <form id="task-form" class="task-form">
+                    <div class="form-group">
+                        <label for="task-input">What would you like to do?</label>
+                        <input
+                            type="text"
+                            id="task-input"
+                            placeholder="e.g. Finish my assignment..."
+                            maxlength="100"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="task-category">Category</label>
+                            <select id="task-category">
+                                <option value="Personal">Personal</option>
+                                <option value="Study">Study</option>
+                                <option value="Work">Work</option>
+                                <option value="Home">Home</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="task-date">Due date</label>
+                            <input type="date" id="task-date">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="add-button">
+                        <span>+</span> Add my task
+                    </button>
+                </form>
+            </section>
+
+            <section class="tasks-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">YOUR TO-DO LIST</p>
+                        <h2>Today's little steps</h2>
+                    </div>
+                    <span class="task-count" id="task-count">0 tasks</span>
+                </div>
+
+                <div class="filter-tabs">
+                    <button class="filter-button active" data-filter="all">All tasks</button>
+                    <button class="filter-button" data-filter="pending">To do</button>
+                    <button class="filter-button" data-filter="completed">Completed</button>
+                </div>
+
+                <div id="task-list" class="task-list"></div>
+
+                <div id="empty-state" class="empty-state">
+                    <div class="empty-icon">🌼</div>
+                    <h3>Nothing on your list just yet!</h3>
+                    <p>Add your first task and start making little progress.</p>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>Little steps still move you forward. ♡</p>
+                <span>Made with love and a little pink.</span>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

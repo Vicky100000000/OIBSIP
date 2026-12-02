@@ -1,0 +1,493 @@
+
+:root {
+    --pink: #f6c6d4;
+    --pink-dark: #d87598;
+    --pink-light: #fff0f4;
+    --yellow: #f9e6a6;
+    --yellow-light: #fff9e7;
+    --cream: #fffdf8;
+    --white: #ffffff;
+    --text: #51414a;
+    --muted: #9b8991;
+    --border: #f1e4e8;
+    --green: #83aa91;
+    --shadow: 0 8px 28px rgba(170, 112, 135, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff8f7;
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.app-container {
+    width: min(100% - 36px, 850px);
+    margin: 0 auto;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 27px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    color: var(--text);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--pink-dark);
+    margin-left: 4px;
+}
+
+.topbar-note {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.welcome-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    background: var(--pink-light);
+    border-radius: 20px;
+    padding: 45px 40px;
+    margin: 35px 0 22px;
+}
+
+.eyebrow {
+    color: var(--pink-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.welcome-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 6vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.welcome-section h1 em {
+    color: var(--pink-dark);
+}
+
+.welcome-text {
+    color: #8c7881;
+    font-size: 14px;
+}
+
+.welcome-decoration {
+    color: #e8a6bd;
+    font-size: 100px;
+    transform: rotate(-15deg);
+    padding-right: 20px;
+}
+
+.progress-card,
+.task-entry-section,
+.tasks-section {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 27px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow);
+}
+
+.progress-top,
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.progress-top h2,
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.progress-emoji,
+.heading-flower {
+    font-size: 27px;
+}
+
+.progress-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 23px 0 10px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.progress-stats strong {
+    color: var(--pink-dark);
+    font-size: 15px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 10px;
+    background: #f8edf0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #f2a9c0, #f4d78e);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.task-form {
+    margin-top: 23px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    flex: 1;
+}
+
+.form-group label {
+    color: #76636d;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 13px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    background: #fffdfd;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--pink-dark);
+    box-shadow: 0 0 0 3px rgba(216, 117, 152, 0.1);
+}
+
+.form-group input::placeholder {
+    color: #c1b4ba;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-top: 17px;
+}
+
+.add-button {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: 21px;
+    border: none;
+    border-radius: 9px;
+    background: var(--pink-dark);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.add-button:hover {
+    background: #c86489;
+    transform: translateY(-2px);
+}
+
+.add-button span {
+    font-size: 17px;
+    margin-right: 5px;
+}
+
+.task-count {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: var(--yellow-light);
+    color: #a58a4c;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 9px;
+    margin: 23px 0 18px;
+    flex-wrap: wrap;
+}
+
+.filter-button {
+    padding: 8px 15px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--white);
+    color: var(--muted);
+    font-size: 11px;
+    transition: 0.2s ease;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background: var(--pink-light);
+    border-color: var(--pink);
+    color: #bd6686;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #fffdfd;
+    transition: 0.2s ease;
+}
+
+.task-item:hover {
+    border-color: var(--pink);
+    transform: translateY(-1px);
+}
+
+.task-checkbox {
+    appearance: none;
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    border: 1.5px solid #e5b1c2;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+}
+
+.task-checkbox:checked {
+    background: var(--green);
+    border-color: var(--green);
+}
+
+.task-checkbox:checked::after {
+    content: "✓";
+    position: absolute;
+    color: white;
+    font-size: 12px;
+    left: 4px;
+    top: 0px;
+}
+
+.task-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-title {
+    font-size: 13px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.task-meta {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.category-tag {
+    padding: 3px 8px;
+    border-radius: 20px;
+    background: var(--yellow-light);
+    color: #9a8148;
+}
+
+.task-item.completed .task-title {
+    color: #a99da2;
+    text-decoration: line-through;
+}
+
+.task-item.completed {
+    background: #fffafb;
+}
+
+.task-actions {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.action-button {
+    width: 31px;
+    height: 31px;
+    border: none;
+    border-radius: 8px;
+    background: #fdf2f5;
+    color: #b8758e;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.action-button:hover {
+    background: var(--pink);
+    color: #744457;
+}
+
+.delete-button {
+    background: #fff3ef;
+    color: #d58c79;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.empty-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.empty-state h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.footer {
+    padding: 22px 0 35px;
+    text-align: center;
+}
+
+.footer p {
+    color: #9b7484;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+}
+
+.footer span {
+    display: block;
+    color: #b5a6ac;
+    font-size: 10px;
+    margin-top: 7px;
+}
+
+@media (max-width: 600px) {
+    .app-container {
+        width: min(100% - 24px, 850px);
+    }
+
+    .topbar {
+        padding: 20px 0;
+    }
+
+    .topbar-note {
+        font-size: 10px;
+    }
+
+    .welcome-section {
+        padding: 32px 23px;
+        margin-top: 22px;
+    }
+
+    .welcome-decoration {
+        font-size: 65px;
+        padding-right: 0;
+    }
+
+    .welcome-text {
+        max-width: 230px;
+        line-height: 1.6;
+    }
+
+    .progress-card,
+    .task-entry-section,
+    .tasks-section {
+        padding: 20px 16px;
+    }
+
+    .progress-top h2,
+    .section-heading h2 {
+        font-size: 19px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .task-item {
+        gap: 9px;
+        padding: 13px 10px;
+    }
+
+    .task-actions {
+        gap: 4px;
+    }
+
+    .action-button {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+@media (max-width: 380px) {
+    .welcome-decoration {
+        display: none;
+    }
+
+    .topbar-note {
+        display: none;
+    }
+}
