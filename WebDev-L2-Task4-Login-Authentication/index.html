@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accessly is a simple login and registration demonstration.">
+    <title>Accessly | Welcome</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="page-wrapper">
+
+        <section class="auth-card" id="auth-card">
+
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <span>accessly</span>
+            </div>
+
+            <div class="auth-heading">
+                <p class="eyebrow" id="eyebrow">WELCOME BACK</p>
+                <h1 id="form-title">Good to see you <em>again.</em></h1>
+                <p id="form-subtitle">Sign in to continue to your account.</p>
+            </div>
+
+            <div class="auth-tabs">
+                <button type="button" class="tab-button active" id="login-tab">
+                    Sign in
+                </button>
+                <button type="button" class="tab-button" id="register-tab">
+                    Create account
+                </button>
+            </div>
+
+            <form id="auth-form" novalidate>
+
+                <div class="form-group" id="name-group" hidden>
+                    <label for="name">Full name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                    >
+                    <small class="field-error" id="name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                    >
+                    <small class="field-error" id="email-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="password-wrapper">
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            data-target="password"
+                            aria-label="Show password"
+                        >Show</button>
+                    </div>
+                    <small class="field-error" id="password-error"></small>
+                </div>
+
+                <div class="form-group" id="confirm-group" hidden>
+                    <label for="confirm-password">Confirm password</label>
+                    <div class="password-wrapper">
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            placeholder="Enter your password again"
+                            autocomplete="new-password"
+                        >
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            data-target="confirm-password"
+                            aria-label="Show confirmation password"
+                        >Show</button>
+                    </div>
+                    <small class="field-error" id="confirm-error"></small>
+                </div>
+
+                <p class="form-message" id="form-message" role="alert"></p>
+
+                <button type="submit" class="submit-button" id="submit-button">
+                    Sign in to your account <span>→</span>
+                </button>
+
+            </form>
+
+            <p class="switch-text" id="switch-text">
+                Don't have an account?
+                <button type="button" id="switch-link">Create one</button>
+            </p>
+
+            <div class="auth-footer">
+                <span>✦</span> A simple space for your account.
+            </div>
+
+        </section>
+
+        <section class="dashboard-card" id="dashboard" hidden>
+
+            <div class="dashboard-top">
+                <div class="brand">
+                    <span class="brand-icon">✦</span>
+                    <span>accessly</span>
+                </div>
+
+                <button type="button" class="logout-button" id="logout-button">
+                    Log out ↗
+                </button>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="welcome-icon">✿</div>
+                <p class="eyebrow">YOUR PERSONAL SPACE</p>
+                <h1>Welcome, <em id="user-name">friend</em>!</h1>
+                <p class="dashboard-description">
+                    You've successfully signed in. We're happy to have you here.
+                </p>
+
+                <div class="account-info">
+                    <p class="info-label">ACCOUNT DETAILS</p>
+
+                    <div class="info-row">
+                        <span>Name</span>
+                        <strong id="dashboard-name">Your name</strong>
+                    </div>
+
+                    <div class="info-row">
+                        <span>Email</span>
+                        <strong id="dashboard-email">your@email.com</strong>
+                    </div>
+
+                    <div class="info-row">
+                        <span>Account status</span>
+                        <strong class="status">Signed in ✓</strong>
+                    </div>
+                </div>
+
+                <p class="dashboard-note">
+                    ✦ You're all set. Make yourself at home!
+                </p>
+            </div>
+
+            <div class="auth-footer">
+                Accessly · Your account, your space.
+            </div>
+
+        </section>
+
+        <footer class="page-footer">
+            <p>Designed with care. <span>♡</span></p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
